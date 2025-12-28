@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<supplierdetails>
+	<supplier>
+		<kode>SUP01</kode>
+		<nama>PT ABC</nama>
+		<alamat>Jl. Rambutan</alamat>
+	</supplier>
+	<supplier>
+		<kode>SUP02</kode>
+		<nama>PT XYZ</nama>
+		<alamat>Jl. Nangka</alamat>
+	</supplier>
+	<supplier>
+		<kode>SUP03</kode>
+		<nama>CV Semangat</nama>
+		<alamat>Jl. Mawar</alamat>
+	</supplier>
+	<supplier>
+		<kode>SUP04</kode>
+		<nama>CV Merdeka</nama>
+		<alamat>Jl. Melati</alamat>
+	</supplier>
+	<supplier>
+		<kode>SUP05</kode>
+		<nama>CV Pantang Mundur</nama>
+		<alamat>Jl. Manggis</alamat>
+	</supplier>
+</supplierdetails>

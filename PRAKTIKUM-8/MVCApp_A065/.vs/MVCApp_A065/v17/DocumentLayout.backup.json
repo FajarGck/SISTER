@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\models\\pegawaimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\models\\pegawaimodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\controllers\\pegawaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\controllers\\pegawaicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\models\\ipegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\models\\ipegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\kepegawaian.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\kepegawaian.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Kepegawaian.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Kepegawaian.edmx",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Kepegawaian.edmx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Kepegawaian.edmx [Diagram1]",
+              "RelativeToolTip": "MVCApp_A065\\Kepegawaian.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-25T13:43:41.817Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPegawaiRepository.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "RelativeToolTip": "MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:41:33.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "e62b3eaa-bcac-479c-8f90-f555a4f8530c",
+        "Display": 0,
+        "X": 1455,
+        "Y": 255,
+        "Width": 1047,
+        "Height": 694,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PegawaiModel.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Models\\PegawaiModel.cs",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Models\\PegawaiModel.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Models\\PegawaiModel.cs",
+              "RelativeToolTip": "MVCApp_A065\\Models\\PegawaiModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:34:02.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PegawaiController.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Controllers\\PegawaiController.cs",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Controllers\\PegawaiController.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Controllers\\PegawaiController.cs",
+              "RelativeToolTip": "MVCApp_A065\\Controllers\\PegawaiController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:53:04.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCApp_A065\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAowPAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-25T13:59:48.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "MVCApp_A065\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "MVCApp_A065\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:58:08.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

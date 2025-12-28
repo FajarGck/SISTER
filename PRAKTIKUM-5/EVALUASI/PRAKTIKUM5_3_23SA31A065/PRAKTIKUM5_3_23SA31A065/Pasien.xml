@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE data_pasien [
+	<!ELEMENT data_pasien (pasien+)>
+	<!ELEMENT pasien (no, nama, tgl_lahir, alamat)>
+	<!ELEMENT no (#PCDATA)>
+	<!ELEMENT nama (#PCDATA)>
+	<!ELEMENT tgl_lahir (#PCDATA)>
+	<!ELEMENT alamat (#PCDATA)>
+]>
+
+<data_pasien>
+	<pasien>
+		<no>22.06.9.01</no>
+		<nama>Budiono</nama>
+		<tgl_lahir>22-10-1999</tgl_lahir>
+		<alamat>Jl. Veteran No 4</alamat>
+	</pasien>
+	<pasien>
+		<no>22.06.9.02</no>
+		<nama>Agus Prada</nama>
+		<tgl_lahir>01-01-2000</tgl_lahir>
+		<alamat>Jl. Mangga No 5</alamat>
+	</pasien>
+	<pasien>
+		<no>22.06.9.03</no>
+		<nama>Dian Utami</nama>
+		<tgl_lahir>14-02-2000</tgl_lahir>
+		<alamat>Jl. Kenanga No 10</alamat>
+	</pasien>
+	<pasien>
+		<no>22.06.9.04</no>
+		<nama>Fahrenza Pasha</nama>
+		<tgl_lahir>01-02-2001</tgl_lahir>
+		<alamat>Jl. Payung No 3</alamat>
+	</pasien>
+	<pasien>
+		<no>22.06.9.05</no>
+		<nama>Rizki Nur</nama>
+		<tgl_lahir>24-01-2019</tgl_lahir>
+		<alamat>Jl. Kaki No 9</alamat>
+	</pasien>
+</data_pasien>

@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\app_data\\produk.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\app_data\\produk.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\views\\produkmvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\views\\produkmvc\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 5\\praksister5_23sa31a065\\praksister5_23sa31a065\\controllers\\produkmvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\controllers\\produkmvccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\controllers\\produkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\controllers\\produkcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\services\\xmlproduk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\services\\xmlproduk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\produk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\produk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PrakSister5_23SA31A065||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\praksister5_23sa31a065\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|solutionrelative:praksister5_23sa31a065\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{545365D2-6D0C-479C-9E16-65AA36179149}|PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 5\\praksister5_23sa31a065\\praksister5_23sa31a065\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|909d16b3-c8e8-43d1-a2b8-26ea0d4b6b57"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdukMVCController.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Controllers\\ProdukMVCController.cs",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\Controllers\\ProdukMVCController.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Controllers\\ProdukMVCController.cs",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\Controllers\\ProdukMVCController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:22:23.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PrakSister5_23SA31A065",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\PrakSister5_23SA31A065.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-27T06:30:24.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:29:20.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "XMLProduk.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Services\\XMLProduk.cs",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\Services\\XMLProduk.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Services\\XMLProduk.cs",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\Services\\XMLProduk.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:26:58.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "produk.xml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\App_Data\\produk.xml",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\App_Data\\produk.xml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\App_Data\\produk.xml",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\App_Data\\produk.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-27T03:29:00.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Views\\ProdukMVC\\Index.cshtml",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\Views\\ProdukMVC\\Index.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Views\\ProdukMVC\\Index.cshtml",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\Views\\ProdukMVC\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T06:30:07.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Produk.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Produk.cs",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\Produk.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Produk.cs",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\Produk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:46:38.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdukController.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Controllers\\ProdukController.cs",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\Controllers\\ProdukController.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\Controllers\\ProdukController.cs",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\Controllers\\ProdukController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:29:32.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "PrakSister5_23SA31A065\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PrakSister5_23SA31A065\\PrakSister5_23SA31A065\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "PrakSister5_23SA31A065\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T06:29:27.001Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

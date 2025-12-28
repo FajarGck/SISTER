@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2142A9B4-4AA4-48DB-ADB9-B4F2A0FD3BD9}|PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 5\\praktikum5_1_23sa31a065\\praktikum5_1_23sa31a065\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2142A9B4-4AA4-48DB-ADB9-B4F2A0FD3BD9}|PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065.csproj|solutionrelative:praktikum5_1_23sa31a065\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2142A9B4-4AA4-48DB-ADB9-B4F2A0FD3BD9}|PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\praktikum5_1_23sa31a065\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{2142A9B4-4AA4-48DB-ADB9-B4F2A0FD3BD9}|PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065.csproj|solutionrelative:praktikum5_1_23sa31a065\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2142A9B4-4AA4-48DB-ADB9-B4F2A0FD3BD9}|PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 5\\praktikum5_1_23sa31a065\\praktikum5_1_23sa31a065\\xmlfile1.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{2142A9B4-4AA4-48DB-ADB9-B4F2A0FD3BD9}|PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065.csproj|solutionrelative:praktikum5_1_23sa31a065\\xmlfile1.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx.cs",
+              "RelativeToolTip": "PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T13:14:01.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XMLFile1.xml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065\\XMLFile1.xml",
+              "RelativeDocumentMoniker": "PRAKTIKUM5_1_23SA31A065\\XMLFile1.xml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065\\XMLFile1.xml",
+              "RelativeToolTip": "PRAKTIKUM5_1_23SA31A065\\XMLFile1.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-27T12:57:17.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\PRAKTIKUM5_1_23SA31A065\\PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx",
+              "RelativeToolTip": "PRAKTIKUM5_1_23SA31A065\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-27T01:20:15.251Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

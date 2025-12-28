@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE data_mahasiswa [
+	<!ELEMENT data_mahasiswa (mahasiswa+)>
+	<!ELEMENT mahasiswa (nim, nama, prodi)>
+	<!ELEMENT nim (#PCDATA)>
+	<!ELEMENT nama (#PCDATA)>
+	<!ELEMENT prodi (#PCDATA)>
+]>
+<!--NIM: 23SA31A065-->
+<data_mahasiswa>
+	<mahasiswa>
+		<nim>22SA0001</nim>
+		<nama>John Wick</nama>
+		<prodi>Teknologi Informasi</prodi>
+	</mahasiswa>
+	<mahasiswa>
+		<nim>22SA0002</nim>
+		<nama>John F Kenedy</nama>
+		<prodi>Teknologi Informasi</prodi>
+	</mahasiswa>
+</data_mahasiswa>

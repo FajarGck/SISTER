@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 4\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E355928B-AA4B-4F5C-84B8-2E47C07D90AB}|P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 4\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\p4_23sa31a065_fajar-ramadhan_game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E355928B-AA4B-4F5C-84B8-2E47C07D90AB}|P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME.csproj|solutionrelative:p4_23sa31a065_fajar-ramadhan_game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E355928B-AA4B-4F5C-84B8-2E47C07D90AB}|P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME.csproj|d:\\colleges\\semester 5\\sister\\praktikum 4\\p4_23sa31a065_fajar-ramadhan_game\\p4_23sa31a065_fajar-ramadhan_game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E355928B-AA4B-4F5C-84B8-2E47C07D90AB}|P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME.csproj|solutionrelative:p4_23sa31a065_fajar-ramadhan_game\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 4\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs",
+              "RelativeDocumentMoniker": "P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 4\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs",
+              "RelativeToolTip": "P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAwwIgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T07:44:39.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 4\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs",
+              "RelativeDocumentMoniker": "P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 4\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs [Design]",
+              "RelativeToolTip": "P4_23SA31A065_FAJAR-RAMADHAN_GAME\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T07:42:31.659Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

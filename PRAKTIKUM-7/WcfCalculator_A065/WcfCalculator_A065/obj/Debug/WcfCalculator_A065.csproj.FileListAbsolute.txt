@@ -1,0 +1,7 @@
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\bin\WcfCalculator_A065.dll.config
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\bin\WcfCalculator_A065.dll
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\bin\WcfCalculator_A065.pdb
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\obj\Debug\WcfCalculator_A065.csproj.AssemblyReference.cache
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\obj\Debug\WcfCalculator_A065.csproj.CoreCompileInputs.cache
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\obj\Debug\WcfCalculator_A065.dll
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\WcfCalculator_A065\WcfCalculator_A065\obj\Debug\WcfCalculator_A065.pdb

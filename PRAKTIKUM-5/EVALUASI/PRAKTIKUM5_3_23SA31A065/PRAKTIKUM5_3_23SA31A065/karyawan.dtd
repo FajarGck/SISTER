@@ -1,0 +1,6 @@
+﻿<!ELEMENT data_karyawan (karyawan+)>
+<!ELEMENT karyawan (id, nama, gaji, jabatan)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT nama (#PCDATA)>
+<!ELEMENT gaji (#PCDATA)>
+<!ELEMENT jabatan (#PCDATA)>

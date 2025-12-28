@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1494013-2CA6-4291-B25C-AC27758BBC7B}|SOAL1_23SA31A065\\SOAL1_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 5\\evaluasi\\soal1_23sa31a065\\soal1_23sa31a065\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1494013-2CA6-4291-B25C-AC27758BBC7B}|SOAL1_23SA31A065\\SOAL1_23SA31A065.csproj|solutionrelative:soal1_23sa31a065\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1494013-2CA6-4291-B25C-AC27758BBC7B}|SOAL1_23SA31A065\\SOAL1_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\soal1_23sa31a065\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A1494013-2CA6-4291-B25C-AC27758BBC7B}|SOAL1_23SA31A065\\SOAL1_23SA31A065.csproj|solutionrelative:soal1_23sa31a065\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1494013-2CA6-4291-B25C-AC27758BBC7B}|SOAL1_23SA31A065\\SOAL1_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\soal1_23sa31a065\\xmlfile1.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A1494013-2CA6-4291-B25C-AC27758BBC7B}|SOAL1_23SA31A065\\SOAL1_23SA31A065.csproj|solutionrelative:soal1_23sa31a065\\xmlfile1.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\SOAL1_23SA31A065\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "SOAL1_23SA31A065\\WebForm1.aspx.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\SOAL1_23SA31A065\\WebForm1.aspx.cs",
+              "RelativeToolTip": "SOAL1_23SA31A065\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T07:55:29.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\SOAL1_23SA31A065\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "SOAL1_23SA31A065\\WebForm1.aspx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\SOAL1_23SA31A065\\WebForm1.aspx",
+              "RelativeToolTip": "SOAL1_23SA31A065\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-27T07:53:48.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XMLFile1.xml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\SOAL1_23SA31A065\\XMLFile1.xml",
+              "RelativeDocumentMoniker": "SOAL1_23SA31A065\\XMLFile1.xml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 5\\EVALUASI\\SOAL1_23SA31A065\\SOAL1_23SA31A065\\XMLFile1.xml",
+              "RelativeToolTip": "SOAL1_23SA31A065\\XMLFile1.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-10-27T07:48:13.339Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

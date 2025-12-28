@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 3\\P3_23SA31A065_FAJAR - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B70C30AC-C00C-4BCF-AEFE-CD2D8E41A574}|P3_23SA31A065_FAJAR\\P3_23SA31A065_FAJAR.csproj|d:\\colleges\\semester 5\\sister\\praktikum 3\\p3_23sa31a065_fajar - copy\\p3_23sa31a065_fajar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B70C30AC-C00C-4BCF-AEFE-CD2D8E41A574}|P3_23SA31A065_FAJAR\\P3_23SA31A065_FAJAR.csproj|solutionrelative:p3_23sa31a065_fajar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B70C30AC-C00C-4BCF-AEFE-CD2D8E41A574}|P3_23SA31A065_FAJAR\\P3_23SA31A065_FAJAR.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 3\\P3_23SA31A065_FAJAR - Copy\\p3_23sa31a065_fajar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B70C30AC-C00C-4BCF-AEFE-CD2D8E41A574}|P3_23SA31A065_FAJAR\\P3_23SA31A065_FAJAR.csproj|solutionrelative:p3_23sa31a065_fajar\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 3\\P3_23SA31A065_FAJAR - Copy\\P3_23SA31A065_FAJAR\\Form1.cs",
+              "RelativeDocumentMoniker": "P3_23SA31A065_FAJAR\\Form1.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 3\\P3_23SA31A065_FAJAR - Copy\\P3_23SA31A065_FAJAR\\Form1.cs",
+              "RelativeToolTip": "P3_23SA31A065_FAJAR\\Form1.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T13:07:06.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 3\\P3_23SA31A065_FAJAR - Copy\\P3_23SA31A065_FAJAR\\Form1.cs",
+              "RelativeDocumentMoniker": "P3_23SA31A065_FAJAR\\Form1.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 3\\P3_23SA31A065_FAJAR - Copy\\P3_23SA31A065_FAJAR\\Form1.cs [Design]",
+              "RelativeToolTip": "P3_23SA31A065_FAJAR\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T12:27:36.091Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

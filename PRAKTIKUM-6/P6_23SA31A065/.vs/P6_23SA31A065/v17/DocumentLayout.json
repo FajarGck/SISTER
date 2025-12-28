@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\p6_23sa31a065\\form1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|solutionrelative:p6_23sa31a065\\form1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\p6_23sa31a065\\form1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|solutionrelative:p6_23sa31a065\\form1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\p6_23sa31a065\\form1.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|solutionrelative:p6_23sa31a065\\form1.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 6\\p6_23sa31a065\\p6_23sa31a065\\aritmathic.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F115B5B-C5B0-4D13-BD92-DF5D830AFBAA}|P6_23SA31A065\\P6_23SA31A065.csproj|solutionrelative:p6_23sa31a065\\aritmathic.asmx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Aritmathic.asmx.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Aritmathic.asmx.cs",
+              "RelativeDocumentMoniker": "P6_23SA31A065\\Aritmathic.asmx.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Aritmathic.asmx.cs",
+              "RelativeToolTip": "P6_23SA31A065\\Aritmathic.asmx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T11:50:32.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.aspx.designer.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Form1.aspx.designer.cs",
+              "RelativeDocumentMoniker": "P6_23SA31A065\\Form1.aspx.designer.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Form1.aspx.designer.cs",
+              "RelativeToolTip": "P6_23SA31A065\\Form1.aspx.designer.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAwAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:59:16.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.aspx.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Form1.aspx.cs",
+              "RelativeDocumentMoniker": "P6_23SA31A065\\Form1.aspx.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Form1.aspx.cs",
+              "RelativeToolTip": "P6_23SA31A065\\Form1.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T07:58:02.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.aspx",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Form1.aspx",
+              "RelativeDocumentMoniker": "P6_23SA31A065\\Form1.aspx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_23SA31A065\\P6_23SA31A065\\Form1.aspx",
+              "RelativeToolTip": "P6_23SA31A065\\Form1.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-11-03T07:54:39.718Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE data_karyawan SYSTEM "karyawan.dtd">
+
+<data_karyawan>
+	<karyawan>
+		<id>KR001</id>
+		<nama>Rudiana</nama>
+		<gaji>2500000</gaji>
+		<jabatan>Admin</jabatan>
+	</karyawan>
+	<karyawan>
+		<id>AT001</id>
+		<nama>Jordy Pratama</nama>
+		<gaji>3000000</gaji>
+		<jabatan>Manajer Utama</jabatan>
+	</karyawan>
+	<karyawan>
+		<id>AT002</id>
+		<nama>Setiawan</nama>
+		<gaji>2700000</gaji>
+		<jabatan>Staf Keuangan</jabatan>
+	</karyawan>
+	<karyawan>
+		<id>KR002</id>
+		<nama>Fiana Naila</nama>
+		<gaji>1500000</gaji>
+		<jabatan>Cleaning Service</jabatan>
+	</karyawan>
+	<karyawan>
+		<id>KR003</id>
+		<nama>Dinda Kurniasih</nama>
+		<gaji>2000000</gaji>
+		<jabatan>Customer Service</jabatan>
+	</karyawan>
+</data_karyawan>

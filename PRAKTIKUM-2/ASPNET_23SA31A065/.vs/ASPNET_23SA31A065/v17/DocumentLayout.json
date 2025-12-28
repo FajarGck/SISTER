@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 2\\aspnet_23sa31a065\\aspnet_23sa31a065\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|solutionrelative:aspnet_23sa31a065\\index.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 2\\aspnet_23sa31a065\\aspnet_23sa31a065\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|solutionrelative:aspnet_23sa31a065\\index.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 2\\aspnet_23sa31a065\\aspnet_23sa31a065\\tugas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|solutionrelative:aspnet_23sa31a065\\tugas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 2\\aspnet_23sa31a065\\aspnet_23sa31a065\\tugas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1E71D314-FFCD-4040-90A7-092A9FED81FE}|ASPNET_23SA31A065\\ASPNET_23SA31A065.csproj|solutionrelative:aspnet_23sa31a065\\tugas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tugas.aspx",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\Tugas.aspx",
+              "RelativeDocumentMoniker": "ASPNET_23SA31A065\\Tugas.aspx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\Tugas.aspx",
+              "RelativeToolTip": "ASPNET_23SA31A065\\Tugas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-06T08:35:34.92Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.aspx.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\index.aspx.cs",
+              "RelativeDocumentMoniker": "ASPNET_23SA31A065\\index.aspx.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\index.aspx.cs",
+              "RelativeToolTip": "ASPNET_23SA31A065\\index.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T13:08:50.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Tugas.aspx.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\Tugas.aspx.cs",
+              "RelativeDocumentMoniker": "ASPNET_23SA31A065\\Tugas.aspx.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\Tugas.aspx.cs",
+              "RelativeToolTip": "ASPNET_23SA31A065\\Tugas.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwEEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T11:50:09.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "index.aspx",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\index.aspx",
+              "RelativeDocumentMoniker": "ASPNET_23SA31A065\\index.aspx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 2\\ASPNET_23SA31A065\\ASPNET_23SA31A065\\index.aspx",
+              "RelativeToolTip": "ASPNET_23SA31A065\\index.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-06T11:46:50.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

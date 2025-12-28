@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\models\\ipegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\models\\ipegawairepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 8\\mvcapp_a065\\mvcapp_a065\\kepegawaian.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{B56FD32B-4C02-4DE8-8014-9018569D70FB}|MVCApp_A065\\MVCApp_A065.csproj|solutionrelative:mvcapp_a065\\kepegawaian.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Kepegawaian.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Kepegawaian.edmx",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Kepegawaian.edmx",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Kepegawaian.edmx [Diagram1]",
+              "RelativeToolTip": "MVCApp_A065\\Kepegawaian.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-12-25T13:43:41.817Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IPegawaiRepository.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "RelativeDocumentMoniker": "MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 8\\MVCApp_A065\\MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "RelativeToolTip": "MVCApp_A065\\Models\\IPegawaiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-25T13:41:33.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

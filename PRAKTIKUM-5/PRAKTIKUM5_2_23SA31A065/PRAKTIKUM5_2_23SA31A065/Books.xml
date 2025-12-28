@@ -1,0 +1,34 @@
+﻿
+<!--NIM: 23SA31A065-->
+<?xml-stylesheet type="text/css" href="Rule.css"?>
+<books>
+	<heading>Welcome to My Book Store😗😗</heading>
+	<book>
+		<title>Title - : The Wealth of Nations</title>
+		<author>Author - : Adam Smith</author>
+		<publisher>Publisher - : Gramedia</publisher>
+		<edition>Edition - : II</edition>
+		<price>Price - : Rp. 399.999</price>
+	</book>
+	<book>
+		<title>Title - : Zero to One</title>
+		<author>Author - : Peter Thiel</author>
+		<publisher>Publisher - : Gramedia</publisher>
+		<edition>Edition - : II</edition>
+		<price>Price - : Rp. 99.999</price>
+	</book>
+	<book>
+		<title>Title - : Madilog</title>
+		<author>Author - : Tan Malaka</author>
+		<publisher>Publisher - : Gramedia</publisher>
+		<edition>Edition - : II</edition>
+		<price>Price - : Rp. 199.999</price>
+	</book>
+	<book>
+		<title>Title - : Das Kapital</title>
+		<author>Author - : Karl Marx</author>
+		<publisher>Publisher - : Gramedia</publisher>
+		<edition>Edition - : II</edition>
+		<price>Price - : Rp. 399.999</price>
+	</book>
+</books>

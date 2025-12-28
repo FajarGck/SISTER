@@ -1,0 +1,10 @@
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\bin\Debug\ClientWcf_4 digit.exe.config
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\bin\Debug\ClientWcf_4 digit.exe
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\bin\Debug\ClientWcf_4 digit.pdb
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_A065.csproj.AssemblyReference.cache
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_A065.Form1.resources
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_4_digit.Properties.Resources.resources
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_A065.csproj.GenerateResource.cache
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_A065.csproj.CoreCompileInputs.cache
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_4 digit.exe
+D:\Colleges\Semester 5\SISTER\PRAKTIKUM 7\ClientWcf_4 digit\ClientWcf_4 digit\obj\Debug\ClientWcf_4 digit.pdb

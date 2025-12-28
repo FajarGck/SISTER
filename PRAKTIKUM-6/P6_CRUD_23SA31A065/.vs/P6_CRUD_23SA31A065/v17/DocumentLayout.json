@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\views\\data\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\views\\data\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\views\\data\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\views\\data\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\views\\data\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\views\\data\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\views\\data\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\views\\data\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 6\\p6_crud_23sa31a065\\p6_crud_23sa31a065\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|d:\\colleges\\semester 5\\sister\\praktikum 6\\p6_crud_23sa31a065\\p6_crud_23sa31a065\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\datarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\app_data\\data.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\app_data\\data.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\p6_crud_23sa31a065\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B3790D9D-4071-4B5E-86C6-A9E51D38AB32}|P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065.csproj|solutionrelative:p6_crud_23sa31a065\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Edit.cshtml",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\Views\\Data\\Edit.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Edit.cshtml",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\Views\\Data\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:23:43.667Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataController.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Controllers\\DataController.cs",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\Controllers\\DataController.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Controllers\\DataController.cs",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\Controllers\\DataController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:34:47.225Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Create.cshtml",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\Views\\Data\\Create.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Create.cshtml",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\Views\\Data\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:19:44.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataRepository.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\DataRepository.cs",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\DataRepository.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\DataRepository.cs",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\DataRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:07:04.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Index.cshtml",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\Views\\Data\\Index.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Index.cshtml",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\Views\\Data\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:27:32.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Delete.cshtml",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\Views\\Data\\Delete.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Data\\Delete.cshtml",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\Views\\Data\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:24:38.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:25:50.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Data.xml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\App_Data\\Data.xml",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\App_Data\\Data.xml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\App_Data\\Data.xml",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\App_Data\\Data.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-03T08:05:49.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataModel.cs",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\DataModel.cs",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\DataModel.cs",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\DataModel.cs",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\DataModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T08:04:37.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "P6_CRUD_23SA31A065\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Colleges\\Semester 5\\SISTER\\PRAKTIKUM 6\\P6_CRUD_23SA31A065\\P6_CRUD_23SA31A065\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "P6_CRUD_23SA31A065\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-03T08:32:58.334Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

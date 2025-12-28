@@ -1,0 +1,24 @@
+ // TUGAS STREAMWRITER
+ //string folder = @"D:\Colleges\Semester 5\SISTER\PRAKTIKUM 2\";
+ //string filename = "DataMahasiswa.txt";
+ //string fullpath = folder + filename;
+ //using (StreamWriter writer = new StreamWriter(fullpath))
+ //{
+ //    writer.WriteLine("Nama: Fajar Ramadhan");
+ //    writer.WriteLine("NIM: 23SA31A065");
+ //    writer.WriteLine("KELAS: TI23B");
+ //    writer.WriteLine("UTS: 90");
+ //    writer.WriteLine("UAS: 99");
+
+ //}
+ //String readText = File.ReadAllText(fullpath);
+ //Console.WriteLine(readText);
+
+ // TUGAS WriteAllLines
+ string folder = @"D:\Colleges\Semester 5\SISTER\PRAKTIKUM 2\";
+ string filename = "DataMahasiswa.txt";
+ string fullpath = folder + filename;
+ string[] singer = { "Nama: Fajar", "NIM: 23SA31A065", "KELAS: TI23B", "UTS: 88", "UAS: 90" };
+ File.WriteAllLines(fullpath, singer);
+ string readtext = File.ReadAllText(fullpath);
+ Console.WriteLine(readtext);

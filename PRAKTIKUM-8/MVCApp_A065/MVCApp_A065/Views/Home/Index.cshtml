@@ -1,0 +1,263 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Data Pegawai</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+        }
+
+        .content-wrapper {
+            margin-bottom: 20px;
+        }
+
+        input[type="text"], textarea {
+            margin-bottom: 10px;
+            padding: 5px;
+            width: 300px;
+            display: block;
+        }
+
+        input[type="button"] {
+            padding: 5px 10px;
+            margin-right: 5px;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .form-section {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border: 1px solid #ccc;
+            margin-top: 10px;
+        }
+
+        #errmsg {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="content-wrapper">
+            <div class="float-left">
+                <p class="site-title">
+                    <a href="/">STMIK AMIKOM Purwokerto</a>
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <div id="body">
+        <section class="featured">
+            <label>NIP:</label>
+            <input type="text" id="PegawaiId" placeholder="Masukkan NIP disini..." />
+
+            <input type="button" name="btnGetById" value="Cari Berdasarkan NIP" onclick="GetPegawaiByIdJSON()" />
+            <input type="button" name="btnGetAll" value="Tampilkan Semua Data" onclick="GetPegawaiJSON()" />
+        </section>
+
+        <div id="employeesEdit" class="form-section">
+            <h3>Form Data Pegawai</h3>
+            <table>
+                <tr>
+                    <td><label>Nama</label></td>
+                    <td><input type="text" id="txtNama" /></td>
+                </tr>
+                <tr>
+                    <td><label>Gender (L/P)</label></td>
+                    <td><input type="text" id="txtGender" /></td>
+                </tr>
+                <tr>
+                    <td><label>Alamat</label></td>
+                    <td><textarea id="txtAlamat"></textarea></td>
+                </tr>
+                <tr>
+                    <td><label>Kode Jabatan</label></td>
+                    <td><input type="text" id="txtKode" /></td>
+                </tr>
+                <tr>
+                    <td colspan="2"><label id="errMsg"></label></td>
+                </tr>
+            </table>
+
+            <br />
+            <input type="button" value="Tambah Pegawai" onclick="AddPegawai()" style="background-color: #e7f3fe;" />
+            <input type="button" value="Update Pegawai" onclick="UpdatePegawai()" style="background-color: #fff3cd;" />
+            <input type="button" value="Hapus Pegawai" onclick="DeletePegawai()" style="background-color: #f8d7da;" />
+            <input type="button" value="Reset Form" onclick="ResetForm()" />
+        </div>
+
+        <div id="employees"></div>
+    </div>
+
+    <script type="text/javascript">
+        // Sesuaikan URL ini dengan RouteConfig/WebApiConfig Anda
+        // Default modul: amikom/{controller}/{id}
+        var apiUrl = "/amikom/pegawai";
+
+        // 1. Fungsi Reset Form [cite: 520]
+        function ResetForm() {
+            $("#PegawaiId").val("");
+            $("#txtNama").val("");
+            $("#txtGender").val("");
+            $("#txtAlamat").val("");
+            $("#txtKode").val("");
+            $("#errMsg").html("");
+        }
+
+        // 2. Fungsi READ ALL (GET) [cite: 528]
+        function GetPegawaiJSON() {
+            $.getJSON(apiUrl, function (data) {
+                var strHTML = "<h3>Daftar Seluruh Pegawai</h3>";
+                strHTML += "<table>";
+                strHTML += "<tr><th>NIP</th><th>Nama</th><th>Gender</th><th>Alamat</th><th>Kode Jabatan</th></tr>";
+
+                $.each(data, function (key, val) {
+                    strHTML += "<tr>";
+                    strHTML += "<td>" + val.nip + "</td>";
+                    strHTML += "<td>" + val.nama + "</td>";
+                    strHTML += "<td>" + val.jenis_kelamin + "</td>";
+                    strHTML += "<td>" + val.alamat + "</td>";
+                    strHTML += "<td>" + val.kode_jabatan + "</td>";
+                    strHTML += "</tr>";
+                });
+
+                strHTML += "</table>";
+                $('#employees').html(strHTML);
+            });
+        }
+
+        // 3. Fungsi READ BY ID (GET) [cite: 556]
+        function GetPegawaiByIdJSON() {
+            var nip = $("#PegawaiId").val();
+            if (nip == "") {
+                alert("Masukkan NIP terlebih dahulu!");
+                return;
+            }
+
+            $.getJSON(apiUrl + "/" + nip, function (data) {
+                if (data != null) {
+                    $("#txtNama").val(data.nama);
+                    $("#txtGender").val(data.jenis_kelamin);
+                    $("#txtAlamat").val(data.alamat);
+                    $("#txtKode").val(data.kode_jabatan);
+                    $('#errMsg').html('');
+                } else {
+                    alert("Data pegawai tidak ditemukan!");
+                    ResetForm();
+                }
+            })
+            .fail(function (jqXHR, textStatus, err) {
+                $('#errMsg').html('Error: ' + err);
+            });
+        }
+
+        // ==========================================
+        // PENYELESAIAN TUGAS (CRUD LENGKAP)
+        // ==========================================
+
+        // 4. Fungsi CREATE (POST) - Tugas Modul Hal 14
+        function AddPegawai() {
+            var pegawai = {
+                nip: $("#PegawaiId").val(),
+                nama: $("#txtNama").val(),
+                jenis_kelamin: $("#txtGender").val(),
+                alamat: $("#txtAlamat").val(),
+                kode_jabatan: parseInt($("#txtKode").val())
+            };
+
+            $.ajax({
+                url: apiUrl,
+                type: "POST",
+                data: JSON.stringify(pegawai),
+                contentType: "application/json;charset=utf-8",
+                success: function (data) {
+                    alert("Data berhasil ditambahkan!");
+                    GetPegawaiJSON(); // Refresh tabel
+                    ResetForm();
+                },
+                error: function (err) {
+                    $("#errMsg").html("Gagal menambah data. Pastikan NIP unik.");
+                }
+            });
+        }
+
+        // 5. Fungsi UPDATE (PUT) - Tugas Modul Hal 14
+        function UpdatePegawai() {
+            var pegawai = {
+                nip: $("#PegawaiId").val(),
+                nama: $("#txtNama").val(),
+                jenis_kelamin: $("#txtGender").val(),
+                alamat: $("#txtAlamat").val(),
+                kode_jabatan: parseInt($("#txtKode").val())
+            };
+
+            $.ajax({
+                url: apiUrl,
+                type: "PUT",
+                data: JSON.stringify(pegawai),
+                contentType: "application/json;charset=utf-8",
+                success: function (data) {
+                    alert("Data berhasil diupdate!");
+                    GetPegawaiJSON(); // Refresh tabel
+                },
+                error: function (err) {
+                    $("#errMsg").html("Gagal update data. Pastikan NIP benar.");
+                }
+            });
+        }
+
+        // 6. Fungsi DELETE (DELETE) - Tugas Modul Hal 14
+        function DeletePegawai() {
+            var nip = $("#PegawaiId").val();
+            if (nip == "") {
+                alert("Masukkan NIP yang akan dihapus!");
+                return;
+            }
+
+            if (!confirm("Apakah Anda yakin ingin menghapus pegawai dengan NIP " + nip + "?")) {
+                return;
+            }
+
+            $.ajax({
+                url: apiUrl + "/" + nip,
+                type: "DELETE",
+                contentType: "application/json;charset=utf-8",
+                success: function (data) {
+                    alert("Data berhasil dihapus!");
+                    GetPegawaiJSON(); // Refresh tabel
+                    ResetForm();
+                },
+                error: function (err) {
+                    $("#errMsg").html("Gagal menghapus data.");
+                }
+            });
+        }
+    </script>
+</body>
+</html>

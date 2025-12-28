@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE data_mahasiswa SYSTEM "mhs.dtd">
+
+<data_mahasiswa>
+	<mahasiswa>
+		<nim>23SA0001</nim>
+		<nama>John Wick</nama>
+		<prodi>Teknologi Informasi</prodi>
+	</mahasiswa>
+	<mahasiswa>
+		<nim>23SA0002</nim>
+		<nama>John F Kenedy</nama>
+		<prodi>Teknologi Informasi</prodi>
+	</mahasiswa>
+</data_mahasiswa>

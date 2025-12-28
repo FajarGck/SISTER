@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "P4_23SA31A065_FAJAR-RAMADHAN", "P4_23SA31A065_FAJAR-RAMADHAN\P4_23SA31A065_FAJAR-RAMADHAN.csproj", "{535A48EC-10C6-4152-80A0-787CD404153D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{535A48EC-10C6-4152-80A0-787CD404153D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{535A48EC-10C6-4152-80A0-787CD404153D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{535A48EC-10C6-4152-80A0-787CD404153D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{535A48EC-10C6-4152-80A0-787CD404153D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7797E66-7198-4F3A-91C1-A89B24EA2FE2}
+	EndGlobalSection
+EndGlobal
